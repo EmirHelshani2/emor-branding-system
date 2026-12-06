@@ -59,11 +59,11 @@ const testimonials = [
 ];
 
 const clients = [
-  { name: "Vals Decor" },
-  { name: "Pastiçeria Tipa" },
-  { name: "SU Collection" },
-  { name: "Qera Phone Store" },
-  { name: "Lola’s Restaurant", website: "https://lolas-winterberg.de/" },
+  { name: "Vals Decor", logo: "/logos/vals-decor.webp" },
+  { name: "Pastiçeria Tipa", logo: "/logos/tipa.webp" },
+  { name: "SU Collection", logo: "/logos/su-collection.webp" },
+  { name: "Qera Phone Store", logo: "/logos/qera.webp" },
+  { name: "Lola’s Restaurant", logo: "/logos/lolas.png", website: "https://lolas-winterberg.de/" },
 ];
 
 const StarRating = ({ rating }: { rating: number }) => (
@@ -105,6 +105,11 @@ const Portfolio = () => {
           <div className="mb-8 grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
             {clients.map((client, index) => (
               <PremiumCard key={client.name} custom={index} initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="px-6 py-7 text-center">
+                {client.logo && (
+                  <div className={`mx-auto mb-5 flex h-36 w-full max-w-[240px] items-center justify-center overflow-hidden rounded-xl ${client.website ? "bg-black px-3" : "bg-white"}`}>
+                    <img src={client.logo} alt={client.name} className="h-full w-full object-contain" loading="lazy" />
+                  </div>
+                )}
                 <h2 className="text-lg font-semibold text-white">{client.name}</h2>
                 {client.website && <a href={client.website} target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex text-sm text-primary">{t("Website", "Website")} ↗</a>}
               </PremiumCard>

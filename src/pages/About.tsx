@@ -16,8 +16,8 @@ const About = () => {
       photo: "/team/emir.jpg",
       roleAl: "FOUNDER OF EMOR",
       roleEn: "FOUNDER OF EMOR",
-      bioAl: "Emir Helshani është themeluesi i EMOR dhe udhëheq drejtimin kreativ, strategjik dhe teknologjik të agjencisë. Siguron që çdo projekt të ketë identitet të fortë, mesazh që rezonon dhe ekzekutim profesional e të besueshëm.",
-      bioEn: "Emir Helshani is the founder of EMOR and leads the agency’s creative, strategic, and technological direction. He ensures every project has a strong identity, a message that resonates, and professional, reliable execution.",
+      bioAl: "Emir Helshani është themeluesi i EMOR dhe udhëheq drejtimin kreativ, strategjik dhe teknologjik të agjencisë.",
+      bioEn: "Emir Helshani is the founder of EMOR and leads the agency’s creative, strategic, and technological direction.",
     },
     {
       name: "Drin Sylaj",
@@ -303,12 +303,12 @@ const About = () => {
                 <p className="mt-1 text-[0.68rem] font-medium uppercase tracking-[0.16em] text-primary/90">
                   {t(founder.roleAl, founder.roleEn)}
                 </p>
+                <a href={founder.name === "Emir Helshani" ? "tel:+38349569626" : "tel:+38344379510"} className="mt-3 inline-flex text-sm font-medium text-primary">
+                  {founder.name === "Emir Helshani" ? "+383 49 569 626" : "+383 44 379 510"}
+                </a>
                 <p className="mt-3 text-[0.82rem] leading-relaxed text-muted-foreground">
                   {t(founder.bioAl, founder.bioEn)}
                 </p>
-                {founder.name === "Drin Sylaj" && (
-                  <a href="tel:+38344379510" className="mt-4 inline-flex text-sm font-medium text-primary">+383 44 379 510</a>
-                )}
               </PremiumCard>
             ))}
           </div>
