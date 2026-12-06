@@ -2,7 +2,6 @@ import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import {
   ArrowRight,
-  Bot,
   Globe,
   Instagram,
   Mail,
@@ -17,7 +16,7 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import { fadeUp, softReveal } from "@/lib/motion";
 
 const CONTACT_EMAIL = "emormarketing1@gmail.com";
-const CONTACT_PHONES = ["+383 49 569 626"];
+const CONTACT_PHONES = ["+383 49 569 626", "+383 44 379 510"];
 
 // ─── Data ────────────────────────────────────────────────────────────────────
 
@@ -44,25 +43,11 @@ const services = [
       "Website e pastër dhe e shpejtë që prezanton biznesin tuaj dhe ndihmon klientët të ju gjejnë dhe kontaktojnë.",
     descEn:
       "A clean, fast website that presents your business and makes it easy for customers to find and contact you.",
-    priceAl: "Nga €49.99 njëherë",
-    priceEn: "From €49.99 one-time",
+    priceAl: "Nga €249.99 njëherë",
+    priceEn: "From €249.99 one-time",
     featuresAl: ["Dizajn responsive & modern", "Prezantim biznesi & çmimesh", "SSL & siguri e plotë"],
     featuresEn: ["Responsive & modern design", "Business & price presentation", "SSL & full security"],
     tab: "website",
-  },
-  {
-    icon: Bot,
-    titleAl: "AI Chatbot",
-    titleEn: "AI Chatbot",
-    descAl:
-      "Përgjigje automatike 24/7 në Instagram, Facebook ose website-in tuaj. Klientët flasin me AI ose me njeri.",
-    descEn:
-      "Automated 24/7 replies on Instagram, Facebook, or your website. Customers talk to AI or a human.",
-    priceAl: "Nga €59.99 njëherë",
-    priceEn: "From €59.99 one-time",
-    featuresAl: ["Aktiv 24/7 — pa ndërprerje", "AI ose transferim te njeri", "Të gjitha platformat"],
-    featuresEn: ["Active 24/7 — no downtime", "AI or transfer to human", "All platforms"],
-    tab: "chatbot",
   },
 ];
 
@@ -119,21 +104,19 @@ const Index = () => {
                   <>
                     Rrjete sociale.{" "}
                     <span className="gold-gradient-text">Website.</span>{" "}
-                    AI chatbot.
                   </>
                 ) : (
                   <>
                     Social media.{" "}
                     <span className="gold-gradient-text">Websites.</span>{" "}
-                    AI chatbots.
                   </>
                 )}
               </h1>
 
               <p className="mt-3 max-w-lg text-[0.88rem] leading-relaxed text-muted-foreground md:text-[0.92rem]">
                 {t(
-                  "EMOR menaxhon rrjetet sociale, ndërton website dhe instalon chatbot AI — të gjitha për biznesin tuaj.",
-                  "EMOR manages your social media, builds your website, and sets up AI chatbots — all for one business."
+                  "EMOR menaxhon rrjetet sociale dhe ndërton website profesionale për biznesin tuaj.",
+                  "EMOR manages your social media and builds professional websites for your business."
                 )}
               </p>
 
@@ -182,17 +165,9 @@ const Index = () => {
                         icon: Globe,
                         labelAl: "Website Development",
                         labelEn: "Website Development",
-                        priceAl: "nga €49.99 njëherë",
-                        priceEn: "from €49.99 one-time",
+                        priceAl: "nga €249.99 njëherë",
+                        priceEn: "from €249.99 one-time",
                         tab: "website",
-                      },
-                      {
-                        icon: Bot,
-                        labelAl: "AI Chatbot — 24/7",
-                        labelEn: "AI Chatbot — 24/7",
-                        priceAl: "nga €59.99 njëherë",
-                        priceEn: "from €59.99 one-time",
-                        tab: "chatbot",
                       },
                     ].map((item) => (
                       <Link
@@ -241,14 +216,14 @@ const Index = () => {
         <div className="container mx-auto px-4 lg:px-8">
           <SectionHeading
             label={t("Shërbimet tona", "Our services")}
-            title={t("Tre shërbime. Një ekip.", "Three services. One team.")}
+            title={t("Dy shërbime. Një ekip.", "Two services. One team.")}
             subtitle={t(
-              "Zgjidhni çfarë ju nevojitet — ose kombinojini të tria për prani të plotë online.",
-              "Choose what you need — or combine all three for a complete online presence."
+              "Zgjidhni shërbimin që i përshtatet biznesit tuaj.",
+              "Choose the service that fits your business."
             )}
           />
 
-          <div className="grid gap-5 md:grid-cols-3">
+          <div className="grid gap-5 md:grid-cols-2">
             {services.map((service, index) => (
               <motion.div
                 key={service.titleEn}
@@ -300,12 +275,6 @@ const Index = () => {
             ))}
           </div>
 
-          <p className="mt-4 text-center text-[0.82rem] text-muted-foreground">
-            {t("Paketa combo me çmim më të mirë", "Combo packages at a better price")} →{" "}
-            <Link to="/pricing?tab=combos" className="font-medium text-primary hover:underline">
-              {t("Shiko kombinimet", "See bundles")}
-            </Link>
-          </p>
         </div>
       </section>
 
@@ -395,16 +364,16 @@ const Index = () => {
                   <a
                     key={phone}
                     href={`tel:${phone.replace(/\s/g, "")}`}
-                    className="group flex flex-col items-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-4 py-4 text-center transition hover:border-primary/30 hover:bg-primary/[0.06]"
+                    className="group min-w-0 flex flex-col items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-4 py-4 text-center transition hover:border-primary/30 hover:bg-primary/[0.06]"
                   >
                     <div className="flex h-10 w-10 items-center justify-center rounded-full border border-primary/20 bg-primary/10 text-primary transition group-hover:bg-primary/20">
                       <Phone size={18} />
                     </div>
                     <div>
                       <p className="text-[0.68rem] uppercase tracking-[0.14em] text-primary/70">
-                        {t(i === 0 ? "Telefono" : "Telefono", "Call us")}
+                        {i === 0 ? "Emir Helshani" : "Drin Sylaj"}
                       </p>
-                      <p className="mt-0.5 text-[0.85rem] font-semibold text-white">{phone}</p>
+                      <p className="mt-0.5 break-words text-[0.85rem] font-semibold text-white">{phone}</p>
                     </div>
                   </a>
                 ))}
@@ -413,7 +382,7 @@ const Index = () => {
                   href="https://instagram.com/emor_marketing"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex flex-col items-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-4 py-4 text-center transition hover:border-primary/30 hover:bg-primary/[0.06]"
+                  className="group min-w-0 flex flex-col items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-4 py-4 text-center transition hover:border-primary/30 hover:bg-primary/[0.06]"
                 >
                   <div className="flex h-10 w-10 items-center justify-center rounded-full border border-primary/20 bg-primary/10 text-primary transition group-hover:bg-primary/20">
                     <Instagram size={18} />
@@ -422,20 +391,20 @@ const Index = () => {
                     <p className="text-[0.68rem] uppercase tracking-[0.14em] text-primary/70">
                       {t("DM Instagram", "DM on Instagram")}
                     </p>
-                    <p className="mt-0.5 text-[0.85rem] font-semibold text-white">@emor_marketing</p>
+                    <p className="mt-0.5 break-words text-[0.85rem] font-semibold text-white">@emor_marketing</p>
                   </div>
                 </a>
 
                 <a
                   href={`mailto:${CONTACT_EMAIL}`}
-                  className="group flex flex-col items-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-4 py-4 text-center transition hover:border-primary/30 hover:bg-primary/[0.06]"
+                  className="group min-w-0 flex flex-col items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-4 py-4 text-center transition hover:border-primary/30 hover:bg-primary/[0.06]"
                 >
                   <div className="flex h-10 w-10 items-center justify-center rounded-full border border-primary/20 bg-primary/10 text-primary transition group-hover:bg-primary/20">
                     <Mail size={18} />
                   </div>
                   <div>
                     <p className="text-[0.68rem] uppercase tracking-[0.14em] text-primary/70">Email</p>
-                    <p className="mt-0.5 text-[0.85rem] font-semibold text-white">emormarketing1@</p>
+                    <p className="mt-0.5 break-words text-[0.85rem] font-semibold text-white">{CONTACT_EMAIL}</p>
                   </div>
                 </a>
               </div>

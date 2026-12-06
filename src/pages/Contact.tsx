@@ -8,7 +8,7 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import { fadeUp, softReveal } from "@/lib/motion";
 
 const CONTACT_EMAIL = "emormarketing1@gmail.com";
-const CONTACT_PHONES = ["+383 49 569 626"];
+const CONTACT_PHONES = ["+383 49 569 626", "+383 44 379 510"];
 
 const Contact = () => {
   const { t } = useLanguage();
@@ -176,8 +176,8 @@ const Contact = () => {
                       onChange={(e) => setForm({ ...form, message: e.target.value })}
                       className={`${inputClass} resize-none`}
                       placeholder={t(
-                        "Na tregoni çfarë ju nevojitet — social media, website, AI chatbot ose diçka tjetër.",
-                        "Tell us what you need — social media, website, AI chatbot, or something else."
+                        "Na tregoni çfarë ju nevojitet — social media, website ose diçka tjetër.",
+                        "Tell us what you need — social media, website, or something else."
                       )}
                     />
                   </div>

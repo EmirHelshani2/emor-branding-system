@@ -19,6 +19,14 @@ const About = () => {
       bioAl: "Emir Helshani është themeluesi i EMOR dhe udhëheq drejtimin kreativ, strategjik dhe teknologjik të agjencisë. Siguron që çdo projekt të ketë identitet të fortë, mesazh që rezonon dhe ekzekutim profesional e të besueshëm.",
       bioEn: "Emir Helshani is the founder of EMOR and leads the agency’s creative, strategic, and technological direction. He ensures every project has a strong identity, a message that resonates, and professional, reliable execution.",
     },
+    {
+      name: "Drin Sylaj",
+      photo: null,
+      roleAl: "PARTNER",
+      roleEn: "PARTNER",
+      bioAl: "Partner në EMOR.",
+      bioEn: "Partner at EMOR.",
+    },
   ];
 
   const values = [
@@ -89,8 +97,8 @@ const About = () => {
           "EMOR was built for businesses that want digital presence with class and performance."
         )}
         subtitle={t(
-          "Ne jemi partner për branding, websites, AI dhe rritje të menduar.",
-          "We are a partner for branding, websites, AI, and thoughtful growth."
+          "Ne jemi partner për branding, websites dhe rritje të menduar.",
+          "We are a partner for branding, websites, and thoughtful growth."
         )}
         stats={[
           { label: t("Qasje", "Approach"), value: t("Brand-first", "Brand-first") },
@@ -117,8 +125,8 @@ const About = () => {
                   </span>
                   <h2 className="mt-4 text-[1.4rem] font-bold tracking-[-0.035em] text-white md:text-[1.6rem]">
                     {t(
-                      "Social media, website dhe AI chatbot — ndërtuar për biznese serioze.",
-                      "Social media, websites, and AI chatbots — built for serious businesses."
+                      "Social media dhe website — ndërtuar për biznese serioze.",
+                      "Social media and websites — built for serious businesses."
                     )}
                   </h2>
                   <p className="mt-3 max-w-xl text-[0.875rem] leading-relaxed text-muted-foreground">
@@ -263,15 +271,15 @@ const About = () => {
       <section className="section-padding bg-secondary/20">
         <div className="container mx-auto px-4 lg:px-8">
           <SectionHeading
-            label={t("Themeluesi", "Founder")}
-            title={t("Themeluesi i EMOR", "The founder behind EMOR")}
+            label={t("Ekipi", "Team")}
+            title={t("Themeluesi dhe partneri i EMOR", "The founder and partner behind EMOR")}
             subtitle={t(
               "Drejtim kreativ dhe strukturë teknike për ide që bëhen prezencë reale.",
               "Creative direction and technical structure turning ideas into real presence."
             )}
           />
 
-          <div className="grid gap-4 max-w-md mx-auto">
+          <div className="grid gap-5 md:grid-cols-2 max-w-3xl mx-auto items-stretch">
             {founders.map((founder, index) => (
               <PremiumCard
                 key={founder.name}
@@ -282,27 +290,12 @@ const About = () => {
                 variants={fadeUp}
                 className="px-5 py-5 text-center"
               >
-                <div className="mx-auto h-24 w-24 overflow-hidden rounded-full border-2 border-primary/25 shadow-[0_0_32px_rgba(212,177,61,0.15)]">
-                  <img
-                    src={founder.photo}
-                    alt={founder.name}
-                    className="h-full w-full object-cover object-top"
-                    onError={(e) => {
-                      const target = e.currentTarget;
-                      target.style.display = "none";
-                      const parent = target.parentElement;
-                      if (parent) {
-                        parent.style.display = "flex";
-                        parent.style.alignItems = "center";
-                        parent.style.justifyContent = "center";
-                        parent.style.fontSize = "1.4rem";
-                        parent.style.fontWeight = "700";
-                        parent.style.color = "hsl(44 71% 58%)";
-                        parent.style.background = "rgba(212,177,61,0.08)";
-                        parent.innerText = founder.name.split(" ").map((p) => p[0]).join("");
-                      }
-                    }}
-                  />
+                <div className="mx-auto flex h-24 w-24 items-center justify-center">
+                  {founder.photo ? (
+                    <img src={founder.photo} alt={founder.name} className="h-24 w-24 rounded-full border-2 border-primary/25 object-cover object-top" />
+                  ) : (
+                    <span className="text-[0.68rem] font-medium uppercase tracking-[0.25em] text-primary/70">EMOR PARTNER</span>
+                  )}
                 </div>
                 <h3 className="mt-4 text-[1.1rem] font-bold tracking-[-0.03em] text-white">
                   {founder.name}
@@ -313,6 +306,9 @@ const About = () => {
                 <p className="mt-3 text-[0.82rem] leading-relaxed text-muted-foreground">
                   {t(founder.bioAl, founder.bioEn)}
                 </p>
+                {founder.name === "Drin Sylaj" && (
+                  <a href="tel:+38344379510" className="mt-4 inline-flex text-sm font-medium text-primary">+383 44 379 510</a>
+                )}
               </PremiumCard>
             ))}
           </div>

@@ -21,8 +21,8 @@ const Services = () => {
         "We manage your Instagram & Facebook every month — posts, stories, hashtags, and a monthly report. Consistent, professional, and creatively directed.",
       platformsAl: "Instagram & Facebook (Premium: + TikTok)",
       platformsEn: "Instagram & Facebook (Premium: + TikTok)",
-      priceAl: "Nga €59.99 (muaji i parë) · pastaj €79.99/muaj",
-      priceEn: "From €59.99 (first month) · then €79.99/month",
+      priceAl: "Nga €79.99/muaj",
+      priceEn: "From €79.99/month",
       featuresAl: [
         "3–5 postime në javë (sipas planit)",
         "3 stories/javë – stories çdo ditë (Premium)",
@@ -54,12 +54,11 @@ const Services = () => {
         "Ndërtojmë website të pastër dhe të shpejtë që prezanton biznesin tuaj, shfaq çmimet dhe ndihmon klientët të ju kontaktojnë.",
       descEn:
         "We build clean, fast websites that present your business, display your pricing, and make it easy for customers to contact you.",
-      platformsAl: "Landing Page ose Website i Plotë Custom",
-      platformsEn: "Simple Landing Page or Full Custom Website",
-      priceAl: "Nga €49.99 njëherë + mirëmbajtje mujore",
-      priceEn: "From €49.99 one-time + monthly maintenance",
+      platformsAl: "Website i Plotë Custom",
+      platformsEn: "Full Custom Website",
+      priceAl: "Nga €249.99 njëherë + mirëmbajtje mujore",
+      priceEn: "From €249.99 one-time + monthly maintenance",
       featuresAl: [
-        "Landing Page: website një faqesh (€49.99)",
         "Prezantim i biznesit dhe çmimeve tuaja",
         "Opsion kontakti i lehtë për klientët",
         "Website Custom: shumë faqe (€249.99)",
@@ -71,7 +70,6 @@ const Services = () => {
         "Mirëmbajtje mujore teknike",
       ],
       featuresEn: [
-        "Landing Page: one-page website (€49.99)",
         "Presentation of your business and prices",
         "Easy contact option for customers",
         "Full Custom: multi-page website (€249.99)",
@@ -83,41 +81,6 @@ const Services = () => {
         "Monthly technical maintenance",
       ],
     },
-    {
-      icon: Bot,
-      pricingTab: "chatbot",
-      contactPackage: "AI Chatbot",
-      titleAl: "AI Chatbots",
-      titleEn: "AI Chatbots",
-      descAl:
-        "Instalojmë chatbot AI që u përgjigjet mesazheve 24/7 në Instagram, Facebook ose website-in tuaj. Klientët mund të flasin me AI ose me njeri.",
-      descEn:
-        "We set up an AI chatbot that replies to messages 24/7 on Instagram, Facebook, or your website. Customers can talk to AI or a human at any time.",
-      platformsAl: "Një platformë, Website, Të gjitha platformat, ose Combo",
-      platformsEn: "One platform, Website, All platforms, or Combo",
-      priceAl: "Nga €59.99 njëherë + mirëmbajtje mujore",
-      priceEn: "From €59.99 one-time + monthly maintenance",
-      featuresAl: [
-        "Përgjigje automatike 24/7",
-        "Klienti flet me AI ose transferohet te njeri",
-        "Chatbot në një platformë (€59.99)",
-        "Chatbot në website (€79.99)",
-        "Chatbot në të gjitha platformat (€179.99)",
-        "Chatbot në të gjitha + website (€229.99)",
-        "Integrimi i lehtë me rrjetet ekzistuese",
-        "Mirëmbajtje mujore e sigurt",
-      ],
-      featuresEn: [
-        "Automated replies 24/7",
-        "Customer speaks to AI or is transferred to a human",
-        "One platform chatbot (€59.99)",
-        "Website chatbot (€79.99)",
-        "All platforms chatbot (€179.99)",
-        "All platforms + website (€229.99)",
-        "Easy integration with existing channels",
-        "Secure monthly maintenance",
-      ],
-    },
   ];
 
   return (
@@ -125,12 +88,12 @@ const Services = () => {
       <PageHero
         label={t("Shërbimet tona", "Our services")}
         title={t(
-          "Tre shërbime. Rezultate reale.",
-          "Three services. Real results."
+          "Dy shërbime. Rezultate reale.",
+          "Two services. Real results."
         )}
         subtitle={t(
-          "Social media, website dhe AI chatbot — ndërtuar për biznese që duan prani profesionale online.",
-          "Social media, website, and AI chatbot — built for businesses that want a professional online presence."
+          "Social media dhe website — ndërtuar për biznese që duan prani profesionale online.",
+          "Social media and website — built for businesses that want a professional online presence."
         )}
       />
 

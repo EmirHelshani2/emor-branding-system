@@ -58,6 +58,14 @@ const testimonials = [
   },
 ];
 
+const clients = [
+  { name: "Vals Decor" },
+  { name: "Pastiçeria Tipa" },
+  { name: "SU Collection" },
+  { name: "Qera Phone Store" },
+  { name: "Lola’s Restaurant", website: "https://lolas-winterberg.de/" },
+];
+
 const StarRating = ({ rating }: { rating: number }) => (
   <div className="flex gap-0.5">
     {Array.from({ length: 5 }).map((_, i) => (
@@ -87,13 +95,21 @@ const Portfolio = () => {
         label={t("Klientët tanë", "Our clients")}
         title={t("Besuar nga klientët.", "Trusted by clients.")}
         subtitle={t(
-          "Fjalë reale nga biznese reale. Kjo është arsyeja pse klientët tanë vazhdojnë të punojnë me ne.",
-          "Real words from real businesses. This is why our clients keep working with us."
+          "Biznese që na kanë besuar praninë e tyre digjitale.",
+          "Businesses that trust us with their digital presence."
         )}
       />
 
       <section className="section-padding pt-6">
         <div className="container mx-auto px-4 lg:px-8">
+          <div className="mb-8 grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
+            {clients.map((client, index) => (
+              <PremiumCard key={client.name} custom={index} initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="px-6 py-7 text-center">
+                <h2 className="text-lg font-semibold text-white">{client.name}</h2>
+                {client.website && <a href={client.website} target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex text-sm text-primary">{t("Website", "Website")} ↗</a>}
+              </PremiumCard>
+            ))}
+          </div>
           <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
             {testimonials.map((client, index) => (
               <PremiumCard
