@@ -17,7 +17,7 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import { fadeUp, softReveal } from "@/lib/motion";
 
 const CONTACT_EMAIL = "emormarketing1@gmail.com";
-const CONTACT_PHONES = ["+383 49 569 626", "+383 45 224 443"];
+const CONTACT_PHONES = ["+383 49 569 626"];
 
 // ─── Data ────────────────────────────────────────────────────────────────────
 
@@ -30,8 +30,8 @@ const services = [
       "Menaxhojmë Instagram & Facebook çdo muaj — postime, stories, hashtags dhe raport. Konsistent dhe profesional.",
     descEn:
       "We manage Instagram & Facebook monthly — posts, stories, hashtags and report. Consistent and professional.",
-    priceAl: "Nga €69.99/muaj",
-    priceEn: "From €69.99/month",
+    priceAl: "Nga €79.99/muaj",
+    priceEn: "From €79.99/month",
     featuresAl: ["3–5 postime/javë", "Stories & hashtags trending", "Raport mujor i performancës"],
     featuresEn: ["3–5 posts/week", "Stories & trending hashtags", "Monthly performance report"],
     tab: "social",
@@ -174,8 +174,8 @@ const Index = () => {
                         icon: Share2,
                         labelAl: "Social Media Management",
                         labelEn: "Social Media Management",
-                        priceAl: "nga €69.99/muaj",
-                        priceEn: "from €69.99/month",
+                        priceAl: "nga €79.99/muaj",
+                        priceEn: "from €79.99/month",
                         tab: "social",
                       },
                       {

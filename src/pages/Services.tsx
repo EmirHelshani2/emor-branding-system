@@ -21,8 +21,8 @@ const Services = () => {
         "We manage your Instagram & Facebook every month — posts, stories, hashtags, and a monthly report. Consistent, professional, and creatively directed.",
       platformsAl: "Instagram & Facebook (Premium: + TikTok)",
       platformsEn: "Instagram & Facebook (Premium: + TikTok)",
-      priceAl: "Nga €49 (muaji i parë) · pastaj €69.99/muaj",
-      priceEn: "From €49 (first month) · then €69.99/month",
+      priceAl: "Nga €59.99 (muaji i parë) · pastaj €79.99/muaj",
+      priceEn: "From €59.99 (first month) · then €79.99/month",
       featuresAl: [
         "3–5 postime në javë (sipas planit)",
         "3 stories/javë – stories çdo ditë (Premium)",

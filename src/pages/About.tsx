@@ -12,20 +12,12 @@ const About = () => {
 
   const founders = [
     {
-      name: "Orik Bublaku",
-      photo: "/team/orik.jpg",
-      roleAl: "Creative & Strategy",
-      roleEn: "Creative & Strategy",
-      bioAl: "Orik udhëheq drejtimin kreativ të EMOR. Siguron që çdo projekt të ketë identitet të fortë dhe mesazh që rezonon.",
-      bioEn: "Orik leads EMOR's creative direction. He ensures every project has a strong identity and messaging that resonates.",
-    },
-    {
       name: "Emir Helshani",
       photo: "/team/emir.jpg",
-      roleAl: "Technical & Systems",
-      roleEn: "Technical & Systems",
-      bioAl: "Emir ndërton sistemet teknike pas çdo projekti. Nga websites te AI, ai mban ekzekutimin të pastër dhe të besueshëm.",
-      bioEn: "Emir builds the technical systems behind every project. From websites to AI, he keeps execution clean and reliable.",
+      roleAl: "FOUNDER OF EMOR",
+      roleEn: "FOUNDER OF EMOR",
+      bioAl: "Emir Helshani është themeluesi i EMOR dhe udhëheq drejtimin kreativ, strategjik dhe teknologjik të agjencisë. Siguron që çdo projekt të ketë identitet të fortë, mesazh që rezonon dhe ekzekutim profesional e të besueshëm.",
+      bioEn: "Emir Helshani is the founder of EMOR and leads the agency’s creative, strategic, and technological direction. He ensures every project has a strong identity, a message that resonates, and professional, reliable execution.",
     },
   ];
 
@@ -271,15 +263,15 @@ const About = () => {
       <section className="section-padding bg-secondary/20">
         <div className="container mx-auto px-4 lg:px-8">
           <SectionHeading
-            label={t("Ekipi", "Team")}
-            title={t("Themeluesit e EMOR", "The founders behind EMOR")}
+            label={t("Themeluesi", "Founder")}
+            title={t("Themeluesi i EMOR", "The founder behind EMOR")}
             subtitle={t(
               "Drejtim kreativ dhe strukturë teknike për ide që bëhen prezencë reale.",
               "Creative direction and technical structure turning ideas into real presence."
             )}
           />
 
-          <div className="grid gap-4 md:grid-cols-2 max-w-2xl mx-auto">
+          <div className="grid gap-4 max-w-md mx-auto">
             {founders.map((founder, index) => (
               <PremiumCard
                 key={founder.name}

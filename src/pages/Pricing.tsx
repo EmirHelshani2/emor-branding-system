@@ -17,8 +17,8 @@ const Pricing = () => {
     {
       nameEn: "Basic",
       nameAl: "Basic",
-      firstMonth: "€49",
-      monthly: "€69.99",
+      firstMonth: "€59.99",
+      monthly: "€79.99",
       platformsEn: "Instagram & Facebook",
       platformsAl: "Instagram & Facebook",
       toneEn: "Start with a consistent, professional presence.",
@@ -352,20 +352,20 @@ const Pricing = () => {
       whileInView="visible"
       viewport={{ once: true, amount: 0.2 }}
       variants={fadeUp}
-      className={`flex flex-col px-5 py-5 ${
+      className={`flex flex-col px-5 py-5 [&>div:last-child]:flex [&>div:last-child]:h-full [&>div:last-child]:flex-col ${
         highlight
           ? "border-primary/30 shadow-[0_20px_60px_-36px_rgba(212,177,61,0.5)]"
           : ""
       }`}
     >
       {badge && (
-        <div className="absolute right-3.5 top-3.5 inline-flex items-center gap-1 rounded-full border border-primary/20 bg-primary/10 px-2.5 py-0.5 text-[0.62rem] font-semibold uppercase tracking-[0.16em] text-primary">
+        <div className="relative mb-4 self-center inline-flex items-center gap-1 rounded-full border border-primary/20 bg-[hsl(230,25%,10%)] px-3 py-1 text-[0.62rem] font-semibold uppercase tracking-[0.16em] text-primary">
           <Star size={10} />
           {badge}
         </div>
       )}
 
-      <h3 className="text-[1rem] font-bold text-white pr-16">{name}</h3>
+      <h3 className="text-[1rem] font-bold text-white">{name}</h3>
       <p className="mt-1 text-[0.8rem] text-muted-foreground">{tone}</p>
 
       {platforms && (

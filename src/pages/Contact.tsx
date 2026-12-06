@@ -8,7 +8,7 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import { fadeUp, softReveal } from "@/lib/motion";
 
 const CONTACT_EMAIL = "emormarketing1@gmail.com";
-const CONTACT_PHONES = ["+383 49 569 626", "+383 45 224 443"];
+const CONTACT_PHONES = ["+383 49 569 626"];
 
 const Contact = () => {
   const { t } = useLanguage();
