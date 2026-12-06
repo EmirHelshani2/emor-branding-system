@@ -3,11 +3,9 @@ import { AnimatePresence, motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import {
   ArrowRight,
-  Bot,
   Globe,
   Instagram,
   Mail,
-  Package,
   Phone,
   Search,
   Share2,
@@ -16,7 +14,7 @@ import {
 import { useLanguage } from "@/contexts/LanguageContext";
 
 const CONTACT_EMAIL = "emormarketing1@gmail.com";
-const CONTACT_PHONES = ["+383 49 569 626"];
+const CONTACT_PHONES = ["+383 49 569 626", "+383 44 379 510"];
 
 const QuickNav = () => {
   const [open, setOpen] = useState(false);
@@ -53,8 +51,6 @@ const QuickNav = () => {
     { path: "/services", al: "Shërbimet", en: "Services" },
     { path: "/pricing?tab=social", al: "Social Media — Çmimet", en: "Social Media — Pricing" },
     { path: "/pricing?tab=website", al: "Website — Çmimet", en: "Website — Pricing" },
-    { path: "/pricing?tab=chatbot", al: "AI Chatbot — Çmimet", en: "AI Chatbot — Pricing" },
-    { path: "/pricing?tab=combos", al: "Paketa Combo", en: "Combo Packages" },
     { path: "/clients", al: "Klientët tanë", en: "Our Clients" },
     { path: "/about", al: "Rreth EMOR", en: "About EMOR" },
     { path: "/contact", al: "Kontakt", en: "Contact" },
@@ -64,8 +60,6 @@ const QuickNav = () => {
     "/services": Share2,
     "/pricing?tab=social": Share2,
     "/pricing?tab=website": Globe,
-    "/pricing?tab=chatbot": Bot,
-    "/pricing?tab=combos": Package,
   };
 
   const filtered = query.trim()

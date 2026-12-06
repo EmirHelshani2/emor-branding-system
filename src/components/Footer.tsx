@@ -3,7 +3,7 @@ import { Instagram, Mail, Phone } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import logo from "@/assets/emor-logo.png";
 
-const CONTACT_PHONES = ["+383 49 569 626"];
+const CONTACT_PHONES = ["+383 49 569 626", "+383 44 379 510"];
 
 const Footer = () => {
   const { t } = useLanguage();
@@ -20,8 +20,8 @@ const Footer = () => {
             />
             <p className="mt-4 max-w-sm text-[0.875rem] leading-relaxed text-muted-foreground">
               {t(
-                "Menaxhim rrjetesh sociale, website dhe chatbot AI për biznese në Kosovë dhe rajon.",
-                "Social media management, website development, and AI chatbots for businesses in Kosovo and beyond."
+                "Menaxhim rrjetesh sociale, website për biznese në Kosovë dhe rajon.",
+                "Social media management, website development for businesses in Kosovo and beyond."
               )}
             </p>
           </div>
@@ -57,8 +57,6 @@ const Footer = () => {
             <div className="mt-3 flex flex-col gap-2.5 text-sm text-muted-foreground">
               <span>{t("Social Media Management", "Social Media Management")}</span>
               <span>{t("Website Development", "Website Development")}</span>
-              <span>{t("AI Chatbots", "AI Chatbots")}</span>
-              <span>{t("Paketa Combo", "Combo Packages")}</span>
             </div>
           </div>
 
