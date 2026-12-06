@@ -16,7 +16,7 @@ import {
 import { useLanguage } from "@/contexts/LanguageContext";
 
 const CONTACT_EMAIL = "emormarketing1@gmail.com";
-const CONTACT_PHONES = ["+383 49 569 626", "+383 45 224 443"];
+const CONTACT_PHONES = ["+383 49 569 626"];
 
 const QuickNav = () => {
   const [open, setOpen] = useState(false);

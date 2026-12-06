@@ -3,7 +3,7 @@ import { Instagram, Mail, Phone } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import logo from "@/assets/emor-logo.png";
 
-const CONTACT_PHONES = ["+383 49 569 626", "+383 45 224 443"];
+const CONTACT_PHONES = ["+383 49 569 626"];
 
 const Footer = () => {
   const { t } = useLanguage();
