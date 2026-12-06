@@ -490,7 +490,7 @@ export function generateResponse(input: string, state: ConversationState): BotRe
     }
     const cheapest = [
       "**Opsionet më të përballueshme:**",
-      "• Social Media Basic — €49 muaji i parë, pastaj €69.99/muaj",
+      "• Social Media Basic — €59.99 muaji i parë, pastaj €79.99/muaj",
       "• Website e Thjeshtë — €49.99 një herë + €6.99/muaj",
       "• Chatbot Një Platformë — €59.99 një herë + €19.99/muaj",
       "",

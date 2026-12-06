@@ -7,7 +7,7 @@ export const EMOR = {
   email: "emormarketing1@gmail.com",
   instagram: "emor_marketing",
   instagramUrl: "https://www.instagram.com/emor_marketing",
-  phones: ["+383 49 569 626", "+383 45 224 443"],
+  phones: ["+383 49 569 626"],
   purpose: [
     "Ndihmon bizneset të përmirësojnë praninë e tyre online",
     "Ndihmon bizneset të duken më profesionale në internet",
@@ -40,8 +40,8 @@ export const PACKAGES: Package[] = [
     id: "social-basic",
     name: "Social Media Basic",
     category: "social",
-    firstMonth: 49,
-    monthly: 69.99,
+    firstMonth: 59.99,
+    monthly: 79.99,
     platforms: "Instagram & Facebook",
     features: [
       "3 postime/javë",
@@ -261,7 +261,7 @@ export const BENEFITS: Record<string, string> = {
   "why-branding":
     "Branding-u profesional dhe prania online e bëjnë biznesin tuaj të duket serioz dhe i besueshëm. Përshtypjet e para tani ndodhin online — nëse profilet tuaja duken të çrregullta ose të vjetruara, klientët do të shkojnë te konkurrenti.",
   "why-small-business":
-    "EMOR është ndërtuar për biznese të vogla dhe në rritje. Paketat tona fillojnë vetëm nga €49/muaj — mjaft të përballueshme për çdo biznes, por mjaft profesionale për të konkurruar me kompani më të mëdha.",
+    "EMOR është ndërtuar për biznese të vogla dhe në rritje. Paketat tona fillojnë vetëm nga €59.99 për muajin e parë — mjaft të përballueshme për çdo biznes, por mjaft profesionale për të konkurruar me kompani më të mëdha.",
   "why-emor":
     "EMOR ju jep çdo gjë që ju nevojitet për të rritur online: menaxhim i rrjeteve sociale, website profesionale dhe chatbot AI. Në vend se të punësoni disa freelancer-a ose agjenci, merrni një ekip që bën të gjitha — me çmime për biznese të vogla.",
 };
@@ -315,7 +315,7 @@ export const FAQS: FAQ[] = [
     keywords: ["cheap", "cheapest", "affordable", "budget", "lowest", "lirë", "cmim", "buxhet"],
     question: "Cila paketë është më e lirë?",
     answer:
-      "Opsionet më të përballueshme janë:\n• Social Media Basic — €49 muaji i parë, pastaj €69.99/muaj\n• Website e Thjeshtë — €49.99 një herë + €6.99/muaj mirëmbajtje\n• Chatbot Një Platformë — €59.99 një herë + €19.99/muaj\n\nOse provoni një combo: Social Media + Website e Thjeshtë fillon vetëm €39.99 një herë + €69.99/muaj!",
+      "Opsionet më të përballueshme janë:\n• Social Media Basic — €59.99 muaji i parë, pastaj €79.99/muaj\n• Website e Thjeshtë — €49.99 një herë + €6.99/muaj mirëmbajtje\n• Chatbot Një Platformë — €59.99 një herë + €19.99/muaj\n\nOse provoni një combo: Social Media + Website e Thjeshtë fillon vetëm €39.99 një herë + €69.99/muaj!",
   },
   {
     keywords: ["best", "recommended", "top", "popular", "worth", "mire", "rekomandoni", "vlere"],
